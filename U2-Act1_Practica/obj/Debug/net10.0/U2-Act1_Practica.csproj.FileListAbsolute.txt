@@ -1,0 +1,14 @@
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\bin\Debug\net10.0\U2-Act1_Practica.exe
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\bin\Debug\net10.0\U2-Act1_Practica.deps.json
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\bin\Debug\net10.0\U2-Act1_Practica.runtimeconfig.json
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\bin\Debug\net10.0\U2-Act1_Practica.dll
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\bin\Debug\net10.0\U2-Act1_Practica.pdb
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.AssemblyInfoInputs.cache
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.AssemblyInfo.cs
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.csproj.CoreCompileInputs.cache
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.dll
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\refint\U2-Act1_Practica.dll
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.pdb
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\U2-Act1_Practica.genruntimeconfig.cache
+C:\Users\Luisl\OneDrive\Escritorio\PE - Act\U2-Act1_Practica\obj\Debug\net10.0\ref\U2-Act1_Practica.dll
